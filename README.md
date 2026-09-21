@@ -2,7 +2,7 @@
 
 # Hi, I'm Nitin Patel 👋
 
-### AI & Machine Learning Student&nbsp;|&nbsp;Software Developer
+### AI & Machine Learning Student &nbsp;|&nbsp; Software Developer
 
 <a href="https://portfolio-ni-tin.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" />
@@ -23,59 +23,33 @@
 
 </div>
 
----
+<br>
 
 ## 👨‍💻 About Me
 
-I'm **Nitin Patel**, an **AI & Machine Learning student and software developer** interested in building practical, data-driven solutions.
-
-My interests sit at the intersection of:
+I'm **Nitin Patel**, an **AI & Machine Learning student and software developer** who enjoys building practical, data-driven solutions — taking a problem from **data → analysis → model → solution**.
 
 - 🤖 Artificial Intelligence & Machine Learning
 - 📊 Data Analysis & Data Science
 - 💻 Software Development
-- 🧠 Problem Solving
 - 🔬 Real-world ML applications
 
-I enjoy taking a problem from **data → analysis → model → solution**, while continuously improving my programming and software engineering skills.
-
-I'm currently strengthening my foundations in **Python, data analysis, machine learning, statistics, model evaluation, and collaborative software development**.
+Currently strengthening my foundations in **Python, data analysis, machine learning, statistics, model evaluation, and collaborative software development.**
 
 ---
 
-## 🎯 What I'm Working On
+## 🎯 Currently Working On
 
-| | |
-|---|---|
-| 🤖 Building & experimenting with ML projects | 📊 Advanced data analysis with Python |
-| 🐼 Improving Pandas / NumPy skills | 🧠 Strengthening ML fundamentals |
-| 📈 Model evaluation & validation | 💻 Better software development practices |
-| 🔧 Git & GitHub collaboration | ☁️ ML experimentation in Google Colab |
-| 🚀 Building a strong technical portfolio | |
+- 🤖 Building and experimenting with ML projects
+- 📊 Advanced data analysis with Python (Pandas / NumPy)
+- 📈 Model evaluation & validation techniques
+- 🔧 Git & GitHub collaboration workflows
+- ☁️ ML experimentation in Google Colab
+- 🚀 Growing a strong technical portfolio
 
----
-
-## 🧠 Core Interests
-
-```text
-Artificial Intelligence
-        │
-        ├── Machine Learning
-        │       ├── Data Preprocessing
-        │       ├── Feature Engineering
-        │       ├── Model Training
-        │       └── Model Evaluation
-        │
-        ├── Data Analysis
-        │       ├── Data Cleaning
-        │       ├── Exploratory Data Analysis
-        │       └── Data Visualization
-        │
-        └── Software Development
-                ├── Problem Solving
-                ├── Version Control
-                └── Collaborative Development
-```
+**Active project:** a team-based ML project covering the full workflow —
+`Problem Definition → Data Collection → EDA → Feature Engineering → Model Training → Evaluation → Final Model`
+Built collaboratively using **GitHub, VS Code, and Google Colab**.
 
 ---
 
@@ -111,28 +85,27 @@ Artificial Intelligence
 <td width="33%" valign="top">
 
 ### 🌐 Personal Portfolio
-My personal developer portfolio showcasing my background, skills, projects, and development journey.
+Developer portfolio showcasing my background, skills, and projects.
 
 **Built with:** `React` `TypeScript` `Vite` `Tailwind CSS`
 
-🔗 [Live site](https://portfolio-ni-tin.vercel.app/)
-🔗 [Repository](https://github.com/nitin-patel-0907/Portfolio)
+🔗 [Live site](https://portfolio-ni-tin.vercel.app/) &nbsp;|&nbsp; [Repo](https://github.com/nitin-patel-0907/Portfolio)
 
 </td>
 <td width="33%" valign="top">
 
 ### 💰 FinVista
-A project applying software and data-driven concepts to a practical financial use case.
+Applying software and data-driven concepts to a practical financial use case.
 
-🔗 [Repository](https://github.com/nitin-patel-0907/FinVista)
+🔗 [Repo](https://github.com/nitin-patel-0907/FinVista)
 
 </td>
 <td width="33%" valign="top">
 
 ### 📊 Sales Dashboard
-A data-oriented project analyzing sales information and presenting insights through a dashboard.
+Data-oriented project analyzing sales information and presenting insights through a dashboard.
 
-🔗 [Repository](https://github.com/nitin-patel-0907/Sales_Dashboard)
+🔗 [Repo](https://github.com/nitin-patel-0907/Sales_Dashboard)
 
 </td>
 </tr>
@@ -140,22 +113,7 @@ A data-oriented project analyzing sales information and presenting insights thro
 
 ---
 
-## 🤖 Current Machine Learning Work
-
-I'm currently working on a **team-based Machine Learning project** involving the complete ML workflow:
-
-```text
-Problem Definition → Dataset Collection → Data Understanding → Data Cleaning
-     → Exploratory Data Analysis → Feature Engineering
-     → Train / Validation / Test → Model Training
-     → Model Evaluation → Model Selection → Final Model
-```
-
-Developed collaboratively using **GitHub, VS Code, and Google Colab**.
-
----
-
-## 📚 Machine Learning Concepts I'm Learning
+## 📚 Concepts I'm Learning
 
 <table>
 <tr>
@@ -166,8 +124,7 @@ Developed collaboratively using **GitHub, VS Code, and Google Colab**.
 - Probability
 - Hypothesis Testing
 - Type I & II Errors
-- Homoscedasticity
-- Heteroscedasticity
+- Homo/Heteroscedasticity
 
 </td>
 <td valign="top" width="25%">
@@ -176,24 +133,22 @@ Developed collaboratively using **GitHub, VS Code, and Google Colab**.
 - Supervised / Unsupervised Learning
 - Data Preprocessing
 - Feature Engineering
-- Train/Test Split
 - Cross-Validation
 - Hyperparameter Tuning
 
 </td>
 <td valign="top" width="25%">
 
-**Classification Evaluation**
+**Classification Metrics**
 - Confusion Matrix
 - Accuracy / Precision / Recall
-- F1 Score / F-beta Score
-- PR-AUC
-- Hinge Loss
+- F1 / F-beta Score
+- PR-AUC, Hinge Loss
 
 </td>
 <td valign="top" width="25%">
 
-**Regression Evaluation**
+**Regression Metrics**
 - MAE
 - MSE
 - RMSE
@@ -221,47 +176,34 @@ Developed collaboratively using **GitHub, VS Code, and Google Colab**.
 </p>
 
 <div align="center">
-
 <img src="https://github-profile-trophy.vercel.app/?username=nitin-patel-0907&theme=flat&no-frame=true&margin-w=10&row=1" />
-
 </div>
 
 ---
 
 ## 🎓 Learning Roadmap
 
-```text
-Python → NumPy + Pandas → Data Analysis → Statistics
-    → Machine Learning → Model Evaluation → Advanced ML
-    → Deep Learning → Real-World AI Applications
-```
+`Python → NumPy + Pandas → Data Analysis → Statistics → Machine Learning → Model Evaluation → Advanced ML → Deep Learning → Real-World AI Applications`
 
 ---
 
 ## 💼 Career Interests
 
 🤖 Machine Learning &nbsp;•&nbsp; 🧠 Artificial Intelligence &nbsp;•&nbsp; 📊 Data Analysis &nbsp;•&nbsp; 📈 Data Science
-💻 Software Development &nbsp;•&nbsp; 🔬 ML/AI Projects &nbsp;•&nbsp; 🚀 Internships & Entry-Level Roles
-
----
-
-## 🤝 Connect With Me
-
-<p align="center">
-<a href="https://github.com/nitin-patel-0907"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://portfolio-ni-tin.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
+&nbsp;•&nbsp; 💻 Software Development &nbsp;•&nbsp; 🚀 Internships & Entry-Level Roles
 
 ---
 
 <div align="center">
 
-### ⚡ Developer Mindset
-**Learn → Build → Experiment → Improve → Repeat**
+### ⚡ Learn → Build → Experiment → Improve → Repeat
 
 <i>Building today. Learning every day. 🚀</i>
+
+<a href="https://github.com/nitin-patel-0907"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://portfolio-ni-tin.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 [⭐ Explore my repositories](https://github.com/nitin-patel-0907)
 
