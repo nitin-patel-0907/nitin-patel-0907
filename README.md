@@ -1,210 +1,90 @@
 <div align="center">
 
-# Hi, I'm Nitin Patel 👋
+<img src="./assets/header.svg" alt="Nitin Patel — AI & Machine Learning Student | Software Developer" width="100%" />
 
-### AI & Machine Learning Student &nbsp;|&nbsp; Software Developer
+<br />
 
-<a href="https://portfolio-ni-tin.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="https://github.com/nitin-patel-0907">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="YOUR_LINKEDIN_URL">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:YOUR_EMAIL@example.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<img src="https://readme-typing-svg.demolab.com/?lines=AI+%26+Machine+Learning;Data+%26+Software+Development;Building+Intelligent+Systems;Learning+%7C+Building+%7C+Improving&font=Fira%20Code&center=true&width=600&height=50&color=4F46E5&vCenter=true&size=22" alt="Typing SVG" />
-
-<img src="https://komarev.com/ghpvc/?username=nitin-patel-0907&style=for-the-badge&color=4F46E5" alt="Profile views" />
-
-</div>
-
-<br>
-
-## 👨‍💻 About Me
-
-I'm **Nitin Patel**, an **AI & Machine Learning student and software developer** who enjoys building practical, data-driven solutions — taking a problem from **data → analysis → model → solution**.
-
-- 🤖 Artificial Intelligence & Machine Learning
-- 📊 Data Analysis & Data Science
-- 💻 Software Development
-- 🔬 Real-world ML applications
-
-Currently strengthening my foundations in **Python, data analysis, machine learning, statistics, model evaluation, and collaborative software development.**
-
----
-
-## 🎯 Currently Working On
-
-- 🤖 Building and experimenting with ML projects
-- 📊 Advanced data analysis with Python (Pandas / NumPy)
-- 📈 Model evaluation & validation techniques
-- 🔧 Git & GitHub collaboration workflows
-- ☁️ ML experimentation in Google Colab
-- 🚀 Growing a strong technical portfolio
-
-**Active project:** a team-based ML project covering the full workflow —
-`Problem Definition → Data Collection → EDA → Feature Engineering → Model Training → Evaluation → Final Model`
-Built collaboratively using **GitHub, VS Code, and Google Colab**.
-
----
-
-## 🛠️ Tech Stack
-
-**Programming**
-<p><img src="https://skillicons.dev/icons?i=python,c,cpp,java" /></p>
-
-**Data & Machine Learning**
 <p>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" />
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+  <strong>Building practical ML workflows, data-driven tools, and full-stack web applications.</strong>
 </p>
 
-**Web & Software Development**
-<p><img src="https://skillicons.dev/icons?i=html,css,js,react,typescript,vite,tailwind" /></p>
-
-**Database**
-<p><img src="https://skillicons.dev/icons?i=mysql" /></p>
-
-**Tools & Workflow**
-<p><img src="https://skillicons.dev/icons?i=git,github,vscode,colab" /></p>
-
----
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### 🌐 Personal Portfolio
-Developer portfolio showcasing my background, skills, and projects.
-
-**Built with:** `React` `TypeScript` `Vite` `Tailwind CSS`
-
-🔗 [Live site](https://portfolio-ni-tin.vercel.app/) &nbsp;|&nbsp; [Repo](https://github.com/nitin-patel-0907/Portfolio)
-
-</td>
-<td width="33%" valign="top">
-
-### 💰 FinVista
-Applying software and data-driven concepts to a practical financial use case.
-
-🔗 [Repo](https://github.com/nitin-patel-0907/FinVista)
-
-</td>
-<td width="33%" valign="top">
-
-### 📊 Sales Dashboard
-Data-oriented project analyzing sales information and presenting insights through a dashboard.
-
-🔗 [Repo](https://github.com/nitin-patel-0907/Sales_Dashboard)
-
-</td>
-</tr>
-</table>
-
----
-
-## 📚 Concepts I'm Learning
-
-<table>
-<tr>
-<td valign="top" width="25%">
-
-**Data & Statistics**
-- Descriptive Statistics
-- Probability
-- Hypothesis Testing
-- Type I & II Errors
-- Homo/Heteroscedasticity
-
-</td>
-<td valign="top" width="25%">
-
-**Machine Learning**
-- Supervised / Unsupervised Learning
-- Data Preprocessing
-- Feature Engineering
-- Cross-Validation
-- Hyperparameter Tuning
-
-</td>
-<td valign="top" width="25%">
-
-**Classification Metrics**
-- Confusion Matrix
-- Accuracy / Precision / Recall
-- F1 / F-beta Score
-- PR-AUC, Hinge Loss
-
-</td>
-<td valign="top" width="25%">
-
-**Regression Metrics**
-- MAE
-- MSE
-- RMSE
-- R²
-
-</td>
-</tr>
-</table>
-
----
-
-## 📈 GitHub Activity
-
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=nitin-patel-0907&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitin-patel-0907&layout=compact&theme=transparent&hide_border=true" />
+<p>
+  <a href="https://portfolio-1073211677670.asia-east1.run.app/">Portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/nitin-patel-0907">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/nitin-patel-0907">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:nitinpatel7337@gmail.com">Email</a>
 </p>
 
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=nitin-patel-0907&theme=transparent&hide_border=true" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nitin-patel-0907&theme=minimal&hide_border=true" />
-</p>
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=nitin-patel-0907&theme=flat&no-frame=true&margin-w=10&row=1" />
 </div>
 
 ---
 
-## 🎓 Learning Roadmap
+## About Me
 
-`Python → NumPy + Pandas → Data Analysis → Statistics → Machine Learning → Model Evaluation → Advanced ML → Deep Learning → Real-World AI Applications`
-
----
-
-## 💼 Career Interests
-
-🤖 Machine Learning &nbsp;•&nbsp; 🧠 Artificial Intelligence &nbsp;•&nbsp; 📊 Data Analysis &nbsp;•&nbsp; 📈 Data Science
-&nbsp;•&nbsp; 💻 Software Development &nbsp;•&nbsp; 🚀 Internships & Entry-Level Roles
+I am an engineering student focused on applied Artificial Intelligence, Machine Learning, and software development. I work with Python, SQL, and scikit-learn to prepare data and evaluate models, while building web applications powered by modern APIs and cloud databases. I focus on learning through practical experimentation and turning real-world problems into reliable, usable software.
 
 ---
 
-<div align="center">
+## Technical Skills
 
-### ⚡ Learn → Build → Experiment → Improve → Repeat
+| Category | Technologies |
+| :--- | :--- |
+| **Programming Languages** | Python · TypeScript · JavaScript · SQL |
+| **AI / Machine Learning & Data** | scikit-learn · Pandas · NumPy · Exploratory Data Analysis · Google Gemini API · PyTorch *(learning)* |
+| **Web Development & Backend** | React · Vite · Tailwind CSS · Express · HTML & CSS |
+| **Tools & Platforms** | Git · GitHub · Firebase Auth & Cloud Firestore · Microsoft Azure *(AZ-900)* · Recharts |
 
-<i>Building today. Learning every day. 🚀</i>
+---
 
-<a href="https://github.com/nitin-patel-0907"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://portfolio-ni-tin.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+## Featured Projects
 
-[⭐ Explore my repositories](https://github.com/nitin-patel-0907)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Campus Incident Response</h3>
+      <p><sub><strong>INDIVIDUAL PROJECT</strong> &nbsp;·&nbsp; Independently developed</sub></p>
+      <p>Mobile-first campus complaint and incident-response platform for Indian colleges supporting anonymous reporting, privacy-safe tracking, and AI-assisted triage.</p>
+      <p><code>React</code> &nbsp;<code>TypeScript</code> &nbsp;<code>Express</code> &nbsp;<code>Cloud Firestore</code> &nbsp;<code>Gemini API</code></p>
+      <ul>
+        <li>4-step bilingual (English / Hindi) complaint wizard with anonymous Firebase Auth and local draft auto-save</li>
+        <li>Cross-device public tracking via one-time 12-character codes without exposing reporter identity</li>
+        <li>Server-side Gemini triage (with heuristic fallback), isolated admin review queue, and Recharts safety insights</li>
+      </ul>
+      <p>
+        <a href="https://github.com/nitin-patel-0907/campus-incident-response">Repository</a>
+        &nbsp;·&nbsp;
+        <a href="https://campus-incident-response.ai.studio/">Live Demo</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Cybertrace</h3>
+      <p><sub><strong>TEAM PROJECT</strong> &nbsp;·&nbsp; Collaborative development</sub></p>
+      <p>Cybersecurity threat-analysis and explainability dashboard displaying network flow classifications, dataset visualizations, and SHAP-style feature-importance views.</p>
+      <p><code>React</code> &nbsp;<code>TypeScript</code> &nbsp;<code>Vite</code> &nbsp;<code>Tailwind CSS</code> &nbsp;<code>Recharts</code></p>
+      <ul>
+        <li>Chunked CSV upload (65-column CICIDS2017 schema) with sample flows and a downloadable template</li>
+        <li>Overview dashboard with attack/benign KPIs, Recharts distributions, and ranked risk-record inspection</li>
+        <li>Global and per-row SHAP-style feature-importance views powered by browser-side simulated analysis</li>
+      </ul>
+      <p>
+        <a href="https://github.com/Yash-pandey1208/Cybertrace">Repository</a>
+        &nbsp;·&nbsp;
+        <a href="https://cybertrace-six.vercel.app/">Live Demo</a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-</div>
+---
+
+## Contact
+
+- **Email:** [nitinpatel7337@gmail.com](mailto:nitinpatel7337@gmail.com)
+- **LinkedIn:** [linkedin.com/in/nitin-patel-0907](https://www.linkedin.com/in/nitin-patel-0907)
+- **Portfolio:** [portfolio-1073211677670.asia-east1.run.app](https://portfolio-1073211677670.asia-east1.run.app/)
+- **GitHub:** [github.com/nitin-patel-0907](https://github.com/nitin-patel-0907)
+
+<sub>Open to connecting around applied AI/ML, software engineering projects, and technical collaboration.</sub>
